@@ -33,7 +33,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Vijay_Super_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1356" group-title="Tamil" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/ZeeTamilHD_Thumbnail_7022fe5b-89a2-4cca-a9d0-58e46baa6d5c.png",Zee Tamil HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fd33cd51851b5521bb5fdece842ab046:6b10d6feb4043e893c28817bcc40d86b,ea470858e5e6527abeb5b7713e798ad1:70743944f7b4a39caa4b89a76d88503a
-http://sflex.fun/Sflex-Jio/304101/manifest.mpd
+http://sflex.live/Sflex-Jio/304101/manifest.mpd
 
 #EXTINF:-1 tvg-id="419" group-title="Tamil" tvg-logo="https://tatalogo.pages.dev/708.png",Jaya TV HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
